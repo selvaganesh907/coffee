@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayGen - Payroll Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Navbar -->
+    <nav>
+        <div class="nav-left">
+            <div class="logo">
+
+                <img src="logo.jpg" alt="">
+                <div class="loco-icon"></div> PayGen
+            </div>
+            <ul class="nav-links">
+                <a  href="index.html">Home</a>
+                <a  href="dashboard.html">Dashboard</a>
+                <a  href="generatepayslip.html">Generate PaySlip</a>
+                <a  href="paysliphistory.html">PaySlip History</a>
+                <a  href="Help.html">Help</a>
+            </ul>
+        </div>
+        <div class="user-section">
+            <div class="profile-icon-nav" onclick="showSection('profile')">PS</div>
+            <button class="login-btn" onclick="showSection('login')">Login</button>
+           
+        </div>
+    </nav>
+<div class="dashboard-container">
+        <!-- Left Side Header Info -->
+        <header class="dashboard-header">
+            <h1 class="welcome-text">Welcome back</h1>
+            <h2 class="user-name">Selvaganesh P</h2>
+            <p class="overview-text">Here's an overview of your Payroll information</p>
+        </header>
+
+        <!-- 4 Cards Row -->
+        <section class="cards-grid">
+            <div class="card latest-payslip-card">
+                <h3>Latest Payslip</h3>
+                <p class="card-meta">May 2026</p>
+                <div class="card-value">₹45,000</div>
+            </div>
+            <div class="card">
+                <h3>Earnings</h3>
+                <p class="card-meta">May 2026</p>
+                <div class="card-value">₹45,000</div>
+            </div>
+            <div class="card">
+                <h3> Deductions</h3>
+                <p class="card-meta">May 2026</p>
+                <div class="card-value">₹2,700</div>
+            </div>
+            <div class="card">
+                <h3>Tax Paid</h3>
+                <p class="card-meta">May 2026</p>
+                <div class="card-value">₹42,300</div>
+            </div>
+        </section>
+
+        <!-- Recent Payslips Section (Full Box Model) -->
+        <section class="recent-payslips-container">
+            <h3>Recent Payslips</h3>
+            
+            <!-- Box 1 -->
+            <div class="payslip-row-box">
+                <div class="left-content">
+                    <span class="month-label">May 2026</span>
+                    <div class="breakdown-grey">
+                        <span>Gross: ₹45,000</span>
+                        <span>Deduction: ₹2,700</span>
+                    </div>
+                </div>
+                <div class="right-content">
+                    <span class="status-paid">₹42,300 Paid</span>
+                </div>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="payslip-row-box">
+                <div class="left-content">
+                    <span class="month-label">April 2026</span>
+                    <div class="breakdown-grey">
+                        <span>Gross: ₹45,000</span>
+                        <span>Deduction:₹ 1000</span>
+                    </div>
+                </div>
+                <div class="right-content">
+                    <span class="status-paid">₹44,000 Paid</span>
+                </div>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="payslip-row-box">
+                <div class="left-content">
+                    <span class="month-label">March 2026</span>
+                    <div class="breakdown-grey">
+                        <span>Gross: ₹45,000</span>
+                        <span>Deduction: ₹2,000</span>
+                    </div>
+                </div>
+                <div class="right-content">
+                    <span class="status-paid">₹42,000 Paid</span>
+                </div>
+            </div>
+        </section>
+
+        
+
+
+
+
+
+
+      <script src="script.js"></script>
+
+    </body>
+    </html>
